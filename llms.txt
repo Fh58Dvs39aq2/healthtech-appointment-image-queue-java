@@ -1,0 +1,19 @@
+# healthtech-appointment-image-queue-java
+
+> A Java service example for asynchronous appointment image processing and patient-safe notifications.
+
+## What this repository proves
+
+User outcome: A compact domain workflow that separates asynchronous image work from a patient-safe notification decision.
+Use case: appointment image backlog
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc`
+
+Infrai capabilities used: image.resize, queue.publish, queue.consume
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/healthtech/AppointmentImageWorkflowTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
